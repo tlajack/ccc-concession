@@ -10,8 +10,8 @@ export const cocktails: Cocktail[] = [
     name: 'Bar Down',
     image: '/images/cocktail-bar-down.png',
     ingredients: [
-      'Casa Migos Blanco',
-      'Blue Curacao',
+      'Casamigos Blanco',
+      'Blue Curaçao',
       'Lemonade',
       'Sprite',
       'Garnish Lemon and Lime',
@@ -44,7 +44,7 @@ export const cocktails: Cocktail[] = [
     name: 'Casa Paloma',
     image: '/images/cocktail-casa-paloma.png',
     ingredients: [
-      'Casa Migos Reposado',
+      'Casamigos Reposado',
       'Pink Grapefruit Juice',
       'Simple Syrup',
       'Real Lime Juice',
