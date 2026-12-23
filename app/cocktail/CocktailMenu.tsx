@@ -65,6 +65,13 @@ const Card = styled.section`
   p {
     color: var(--text-muted);
   }
+
+  .subtitle {
+    color: var(--white);
+    font-size: 0.875rem;
+    line-height: 1.4;
+    margin-bottom: 0.5rem;
+  }
 `;
 
 export default function CocktailMenu() {
@@ -83,7 +90,7 @@ export default function CocktailMenu() {
       </Header>
 
       <MenuContainer>
-        {cocktails.map(({ name, note, image, ingredients }, index) => (
+        {cocktails.map(({ name, note, subtitle, image, ingredients }, index) => (
           <Card key={name}>
             <Image
               className="drink"
@@ -98,6 +105,7 @@ export default function CocktailMenu() {
               {name}
               {note && <span className="note"> {note}</span>}
             </h2>
+            {subtitle && <p className="subtitle">{subtitle}</p>}
             <p>{ingredients.join(', ')}</p>
           </Card>
         ))}

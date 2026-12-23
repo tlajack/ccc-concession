@@ -1,6 +1,7 @@
 export type Cocktail = {
   name: string;
   note?: string;
+  subtitle?: string;
   image: string;
   ingredients: string[];
 };
@@ -56,7 +57,7 @@ export const cocktails: Cocktail[] = [
     note: '(Mocktail)',
     image: '/images/cocktail-agave-heat.png',
     ingredients: [
-      'Seedlip, Notas De Agave',
+      'Seedlip Notas De Agave',
       'Passion Fruit Juice',
       'Ginger Beer',
       'Garnish Lemon and Lime',
@@ -64,11 +65,12 @@ export const cocktails: Cocktail[] = [
   },
   {
     name: 'Great Canadian Caesar',
+    subtitle: 'Non-alcoholic version available',
     image: '/images/cocktail-great-canadian-caesar.png',
     ingredients: [
       'Smirnoff Vodka',
       'Matt & Steve’s Caesar Mix',
-      'Matt & Steve’s Extreme Pickle',
+      'Matt & Steve’s Extreme Bean',
     ],
   },
 ];
